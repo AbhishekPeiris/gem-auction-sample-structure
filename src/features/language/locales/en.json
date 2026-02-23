@@ -1,0 +1,28 @@
+{
+  "navbar": {
+    "home": "Home",
+    "auctions": "Auctions",
+    "store": "Store",
+    "login": "Login",
+    "register": "Register",
+    "logout": "Logout"
+  },
+  "home": {
+    "gemstones": "Gemstones",
+    "jewelry": "Jewelry",
+    "store": "Store",
+    "welcome": "Discover Rare Gems & Jewelry"
+  },
+  "auction": {
+    "placeBid": "Place Bid",
+    "currentBid": "Current Bid",
+    "live": "Live Auction",
+    "ended": "Auction Ended"
+  },
+  "common": {
+    "loading": "Loading...",
+    "noData": "No Data Found",
+    "submit": "Submit",
+    "cancel": "Cancel"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "navbar": {
+    "home": "主页",
+    "auctions": "拍卖",
+    "store": "商店",
+    "login": "登录",
+    "register": "注册",
+    "logout": "退出"
+  },
+  "home": {
+    "gemstones": "宝石",
+    "jewelry": "珠宝",
+    "store": "商店",
+    "welcome": "发现稀有宝石和珠宝"
+  },
+  "auction": {
+    "placeBid": "出价",
+    "currentBid": "当前出价",
+    "live": "直播拍卖",
+    "ended": "拍卖结束"
+  },
+  "common": {
+    "loading": "加载中...",
+    "noData": "暂无数据",
+    "submit": "提交",
+    "cancel": "取消"
+  }
+}
